@@ -46,7 +46,7 @@ Here are the main defensive recommendations from the report:
 
 ## Repository Contents
 
-- `2-Host-Pivot-Report.pdf.pdf` — Full penetration test report, findings, PoC steps, post-exploitation notes, and remediation guidance[cite: 17, 18, 47, 48].
+- Full penetration test report, findings, PoC steps, post-exploitation notes, and remediation guidance[cite: 17, 18, 47, 48].
 
 ## Disclaimer
 
